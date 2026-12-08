@@ -2,3 +2,6 @@
 .section-containers{
     @apply px-6 md:px-12 max-w-[1440px] mx-auto
 }
+@theme {
+  --breakpoint-tablet: 1200px;
+}
