@@ -4,4 +4,5 @@
 }
 @theme {
   --breakpoint-tablet: 1200px;
+  --breakpoint-media560: 560px;
 }
