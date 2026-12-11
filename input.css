@@ -1,8 +1,15 @@
 @import "tailwindcss";
-.section-containers{
-    @apply px-6 md:px-12 max-w-[1440px] mx-auto
+
+.section-containers {
+  @apply px-6 md:px-12 max-w-[1440px] mx-auto
 }
+
 @theme {
+  /* Custom breakpoints */
   --breakpoint-tablet: 1200px;
   --breakpoint-media560: 560px;
+  --breakpoint-media440: 440px;
+
+  /* Custom background image */
+  --background-image-testimonial-section: url('./images/testimonial-section-background.png');
 }
